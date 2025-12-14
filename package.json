@@ -1,0 +1,61 @@
+{
+
+  "dependencies": {
+
+    "express": "^5.2.1"
+
+  },
+
+  "devDependencies": {
+
+    "@types/express": "^5.0.6",
+
+    "@types/node": "^25.0.1",
+
+    "nodemon": "^3.1.11",
+
+    "ts-node": "^10.9.2",
+
+    "typescript": "^5.9.3"
+
+  },
+
+  "name": "713-682132010-lab-day2",
+
+  "version": "1.0.0",
+
+  "description": "",
+
+  "main": "index.js",
+
+  "scripts": {
+
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node src/server.ts"
+
+  },
+
+  "repository": {
+
+    "type": "git",
+
+    "url": "git+https://github.com/benzyanutchara/713-682132010-Lab-Day2.git"
+
+  },
+
+  "keywords": [],
+
+  "author": "",
+
+  "license": "ISC",
+
+  "bugs": {
+
+    "url": "https://github.com/benzyanutchara/713-682132010-Lab-Day2/issues"
+
+  },
+
+  "homepage": "https://github.com/benzyanutchara/713-682132010-Lab-Day2#readme"
+
+}
+
